@@ -1,0 +1,20 @@
+# llc71 (VEXO)
+
+> llc71 is a small independent studio making free, private Android apps. No ads, no analytics, no accounts. Apps are downloaded as APK files from GitHub Releases.
+
+Home: https://llc71.github.io/
+GitHub: https://github.com/llc71
+Contact: xos71@hotmail.com
+
+## Apps
+
+- [NymBrows](https://llc71.github.io/NymBrows/): Free, open-source Android browser (GPL-3.0) with ad and tracker blocking, a built-in page translator, HLS video downloads, picture-in-picture and a liquid-glass design. Android 6.0 and newer. Source: https://github.com/llc71/NymBrows
+- [eveAI](https://llc71.github.io/eveAI/): Free, open-source Android AI app (GPL-3.0) that answers with live web search and numbered sources. No API key or setup needed. Web version: https://llc71.github.io/eveAI/app/ Source: https://github.com/llc71/eveAI
+- [NymBoard](https://llc71.github.io/NymBoard/): Free, private multi-language Android keyboard with no internet permission. English, Spanish, Arabic, Urdu, Hindi and Bangla, glass design, cursor control and clipboard pins. Freeware. Source: https://github.com/llc71/NymBoard
+- [NymRec](https://llc71.github.io/NymRec/): Free, open-source Android screen recorder (GPL-3.0): up to 144 fps through Shizuku, root or ADB, internal audio, H.264/HEVC/AV1 and a floating bubble. Source: https://github.com/llc71/NymRec
+- [NymLens](https://llc71.github.io/NymLens/): Free, private Android app (GPL-3.0) that reads text from photos and translates it on the phone, offline after a one-time language download. Copy, share or search the text. Source: https://github.com/llc71/NymLens
+
+## Notes
+
+- All apps are free with no ads or trackers.
+- Downloads: the latest APK for each app is on its GitHub Releases page.
