@@ -1,4 +1,4 @@
-# llc71 (VEXO)
+# llc71 Studio
 
 > llc71 is a small independent studio making free, private Android apps. No ads, no analytics, no accounts. Apps are downloaded as APK files from GitHub Releases.
 
